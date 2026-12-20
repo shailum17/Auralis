@@ -1,6 +1,10 @@
-# Student Community Platform
+# Auralis · Student community platform
 
-A comprehensive, privacy-first student community platform designed to foster safe, supportive academic communities while maintaining strict privacy standards and data minimization principles. Built with modern technologies and a focus on mental wellness, real-time communication, and community engagement.
+Auralis lets students ask questions in a campus forum, post anonymously and continue a conversation in chat. Anonymous posts hide the author’s name from classmates while retaining an account link in the backend.
+
+## Try it locally
+
+Follow the [Quick Start](#-quick-start) to start the services. With two local test accounts, publish a regular post and an anonymous post from one account. Open the forum as the second user and compare the author details that appear on each post.
 
 ## 🌟 Features
 
@@ -102,8 +106,8 @@ chmod +x scripts/setup.sh
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd student-community-platform
+   git clone https://github.com/shailum17/Auralis.git
+   cd Auralis
    ```
 
 2. **Environment Setup**
